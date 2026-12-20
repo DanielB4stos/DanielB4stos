@@ -2,7 +2,7 @@
 
 # Olá, eu sou **DANIEL BASTOS** 👋
 
-**Desenvolvedor(a) em formação · Em aprendizado constante**
+**Analista e Desenvolvedor de Sistemas · Em evolução constante**
 
 </div>
 
@@ -10,8 +10,7 @@
 
 ## Sobre
 
-Formado(a) na área de tecnologia, estou me aprofundando em desenvolvimento de software com foco em **back-end** e **web**. Aprendo na prática: cada conceito novo vira um projeto, e tudo é versionado aqui.
-
+Formado em Análise e Desenvolvimento de Sistemas, estou aprofundando minha prática em desenvolvimento de software, com foco em **back-end**, **Web** e **Automação**. Aprendo construindo: cada conceito novo vira um projeto, e todo o processo fica documentado aqui.
 ---
 
 ## Tecnologias
