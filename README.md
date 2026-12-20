@@ -10,7 +10,7 @@
 
 ## Sobre
 
-Formado em Análise e Desenvolvimento de Sistemas, estou aprofundando minha prática em desenvolvimento de software, com foco em **back-end**, **Web** e **Automação**. Aprendo construindo: cada conceito novo vira um projeto, e todo o processo fica documentado aqui.
+Formado em Análise e Desenvolvimento de Sistemas, estou me aprofundando em desenvolvimento de software, com foco em back-end, web e automação. Aprendo construindo: cada conceito novo vira um projeto, e todo o processo fica documentado aqui.
 ---
 
 ## Tecnologias
