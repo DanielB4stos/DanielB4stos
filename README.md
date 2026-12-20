@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá mundo! , eu sou **DANIEL BASTOS** 👋
+# Olá mundo! Eu sou **DANIEL BASTOS** 👋
 
 **Analista e Desenvolvedor de Sistemas · Em evolução constante**
 
