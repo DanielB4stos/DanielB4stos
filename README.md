@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou **SEU NOME** 👋
+# Olá, eu sou **DANIEL BASTOS** 👋
 
 **Desenvolvedor(a) em formação · Em aprendizado constante**
 
@@ -45,7 +45,5 @@ Formado(a) na área de tecnologia, estou me aprofundando em desenvolvimento de s
 
 ---
 
-## Contato
 
-[LinkedIn](https://www.linkedin.com/in/SEU-USUARIO) · [E-mail](mailto:SEU-EMAIL)
 </div>
